@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.center-box {
+    display: flex;    
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background: #b0f479;
+  }
+  .flex-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;    
+  }
+  .row {
+    padding: 10px;
+    background: #e0e0ff;
+    border: 1px solid #999;
+    width: 100%;/*один блок=один рядок */
+  } 
+  .one-row {
+    display: flex;
+    gap: 10px;   
+  }
+  .box {
+    padding: 20px;
+    background: #e0e0ff;
+    border: 1px solid #999;
+    width: 20%;/*один блок = один рядок */   
+  }
+.flex-columns {
+    display: flex;
+    gap: 10px;
+  }
+  .column {
+    flex: 1;
+    padding: 15px;
+    background: #e8ffe8;
+    height: 200px;
+  }
+   </style>
+</head>
+<body>    
+  <div class="center-box">Центрований елемент</div>  
+  <div class="flex-row">
+        <div class="row">рядок 1</div>
+        <div class="row">рядок 2</div>
+        <div class="row">рядок 3</div>
+  </div>
+  <div class="one-row">
+        <div class="box">блок 1</div>
+        <div class="box">блок 2</div>
+        <div class="box">блок 3</div>
+  </div>  
+     
+
+
+    <div class="flex-columns">
+        <div class="column">Колонка 1</div>
+        <div class="column">Колонка 2</div>
+        <div class="column">Колонка 3</div>
+      </div>
+</body>
+</html>
+

@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Caveat', cursive;
+    background-color: white;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Ліва частина */
+.photo {
+    width: 42.9%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Права частина */
+.content {
+    width: 57.1%;
+    padding: 105px 9% 40px 14.3%;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.description p {
+    margin-bottom: 5px;
+}
+
+.description ul {
+    padding-left: 40px;
+}
+
+.description li {
+    padding-left: 0;
+    margin-bottom: 2px;
+}
+
+/* Кнопка */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 80px;
+}
+
+.button {
+    display: inline-block;
+    background-color: black;
+    color: #f5e4a5;
+    text-decoration: underline;
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+    padding: 15px 55px;
+    min-width: 225px;
+}
+
+.button:hover {
+    background-color: #333;
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .photo {
+        width: 100%;
+        height: 300px;
+    }
+
+    .content {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 21px;
+    }
+
+    .button-container {
+        margin-top: 35px;
+    }
+}
